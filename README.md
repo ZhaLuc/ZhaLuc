@@ -19,4 +19,4 @@ Currently working on my from-scratch x86_64 operating system **Genesis** and my 
 
 Based in AZ, United States <br>
 *Contact*: lucaszhangbusiness@gmail.com <br>
-*Portfolio*: 
+*Portfolio*: [lexuan.dev](https://lexuan.vercel.app/)
