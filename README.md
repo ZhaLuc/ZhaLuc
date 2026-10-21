@@ -2,7 +2,7 @@
 
 17-year-old programmer based in US  
 Computer Science student (B.Sc.) @ ?<br>
-Currently working on my from-scratch x86_64 operating system **[Genesis](https://github.com/ZhaLuc/GenesisOS)** and my from-scratch C compiler  **[mycc](https://github.com/ZhaLuc/mycc)**.
+Currently working on a autonomous indoor SLAM robot **[Gridmark](https://github.com/ZhaLuc/GridMark)** and my from-scratch C compiler  **[mycc](https://github.com/ZhaLuc/mycc)**.
 
 ---
 
