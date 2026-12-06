@@ -1,6 +1,6 @@
 # LeXuan Zhang
 
-17-year-old programmer based in US  
+18-year-old programmer based in US  
 Computer Science student (B.Sc.) @ ?<br>
 Currently working on university research.
 
